@@ -1,5 +1,8 @@
 ## **Chase Putnam**
+![Screenshot_69](https://user-images.githubusercontent.com/124935357/228074991-442d99aa-6510-47cc-a886-f6a43e2ce92c.jpg)
+
 Chase is a student majoring in Computer Science at California State University, East Bay. He has skills in python coding, graphic design, and building websites. Chase also serves as one of the founders of Auto Aid, in which he and his team hope to provide assistance for those disabled and who need to drive through artificial intelligence technology. The goal is to improve the life of disabled humans who want to be able to drive but have disabled legs. In his vision, everyone should have equal opportunity to live the same life as everyone else. As he works on assisted driving with artificial intelligence, he will be able to make his vision a reality through Auto Aid. 
+
 
 ## **Harminder Dhami**
 Harminder is a student majoring in Computer Science at California State University, East Bay. She has skills in coding, team-building, creativity, and has effective communication. Harminder also serves as a co-founder for Auto Aid, in which she and her team hope to provide assistance for disabled drivers through artificial intelligence. From a young age, Harminder has always been interested in the world of technology. Now in college, she is dedicated to learning about the different types of computing and hopes to use the knowledge she gains to help those in need. Harminder is currently prioritizing her studies in Computer Science and eventually seeks to become a software or web developer. She aims to show her creative potential and receive opportunities for growth while working with Auto Aid.

@@ -1,3 +1,13 @@
+## Our Team
+Write information about our team and how we are founders
+(Samah)
+
+## Core Ethics
+Item 3.
+(Samah)
+
+# Founders
+
 ## **Chase Putnam**
 ![Screenshot_69](https://user-images.githubusercontent.com/124935357/228074991-442d99aa-6510-47cc-a886-f6a43e2ce92c.jpg)
 
@@ -12,4 +22,8 @@ Jason Su is a student that majors in Computer Science at California State Univer
 
 ## **Samah Hararah**
 Samah Hararah is a computer science major pursuing her degree at California State University, East Bay. Her interest in technology has led her to want to gain a deeper understanding of the field and the positive impact she can make in technology. Alongside her academic studies, Samah is actively involved in volunteer work. Her dedication to helping others has allowed her to increase her communication skills and listening skills, making her an effective collaborator and teammate. Alongside, she wants to make a positive impact with the use of technology, Samah is driven to apply her skills and knowledge to create meaningful changes. With the startup of Auto Aid, Samah can use her communication skills and listening skills to see what needs to be changed and make meaningful impacts.
+
+# Board Members
+
+
 

@@ -1,5 +1,5 @@
 ## Our Team
-Write information about our team and how we are founders
+Write information about our team and how we are inspired to make this company
 (Samah)
 
 ## Core Ethics

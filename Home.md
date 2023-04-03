@@ -1,11 +1,17 @@
+![](https://github.com/jsu510/CS230-Group-10/blob/main/img/logo.png)
+***
+
+
 # **AI for all your needs**
-
-Image of Auto Aid Logo
-
-
 ### What is Auto Aid?
 General Information put here (Samah)
 
 ### Technology
-Explain our car technology (Jason)
+Our technology focuses on assisting the driver's manual control of their vehicle. The driver will be able to use all functions of a car by interacting with our Artificial Intelligence technology. For example, they can accelerate, deaccelerate and brake through voice commands. In addition to that, our car includes many safety features within our detection system. 
+
+We believe this approach in technology is the best to assist drivers simply because we want them to drive again like normal people. Technology can only go so far to detect all variables of the real world. With our cars, they will be able to drive without the overreliance on technology. Any machine errors and risk of anomalies are significantly reduced. They will able to drive cars safely knowing the wheels are in their hands.
+
+
+
+
 

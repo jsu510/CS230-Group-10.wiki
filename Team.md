@@ -24,6 +24,15 @@ Jason Su is a student that majors in Computer Science at California State Univer
 Samah Hararah is a computer science major pursuing her degree at California State University, East Bay. Her interest in technology has led her to want to gain a deeper understanding of the field and the positive impact she can make in technology. Alongside her academic studies, Samah is actively involved in volunteer work. Her dedication to helping others has allowed her to increase her communication skills and listening skills, making her an effective collaborator and teammate. Alongside, she wants to make a positive impact with the use of technology, Samah is driven to apply her skills and knowledge to create meaningful changes. With the startup of Auto Aid, Samah can use her communication skills and listening skills to see what needs to be changed and make meaningful impacts.
 
 # Board Members
+## **Andrej Karpathy**
+Andrej Karpathy is a computer scientist with expertise in machine learning and AI. As the former Director of AI at Tesla, he has been part of the development of the company's self-driving technology. His experience in working on self-driving cars could benefit Auto Aid, as we are trying to use voice Al to help the car driver rather than the car self-driving itself. Karpathy’s approach and experience could help complete the auto-aid mission. Overall, Andrej Karpathy's background and knowledge make him a great addition to the team.
+
+## **Murray Campbell**
+A member we would want on our board would have to be Murray Campbell. He is a computer scientist who works at one of the most distinguished tech companies, IBM. We want him because of his deep research into artificial intelligence. His research focuses on understanding the capabilities and architecture of artificial intelligence technology. Recently, he has been working on an anomaly detection system where it tries to track early signs of unexpected behavior in health data, finance etc. Since our Auto Aid’s vision was based on artificial intelligence, Campbell would make great contributions to our artificial intelligence system. Whether it’d be implementing a hit collision detection system or just finding the limits of our technology, Campbell would help us evolve our technology even further.
+
+## **Mark Zuckerberg**
+Mark Zuckerberg would be a great addition to our company's board of directors because of his vast experience in the tech industry and his impressive track record of leading one of the most successful social media companies in the world, Facebook. As a successful entrepreneur and innovator, Zuckerberg has demonstrated an ability to navigate complex and rapidly changing markets, and his insights into user behavior and data analysis would be invaluable for our company's growth and development. Additionally, Zuckerberg's commitment to philanthropy and social responsibility aligns with our company's values and mission, and his network and resources could prove invaluable in forging partnerships and expanding our reach. Overall, Mark Zuckerberg's experience, knowledge, and leadership make him an ideal candidate for a board member role in our company.
+
 
 
 

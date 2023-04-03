@@ -1,3 +1,6 @@
 ## Collaboration
 Item 1. C (Jason Su)
 
+WHEELCHAIR CAR WIP
+AI TECHNOLOGY WIP
+HELPING PEOPLE WIP

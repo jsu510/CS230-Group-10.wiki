@@ -1,6 +1,5 @@
 ## Our Team
-Write information about our team and how we are inspired to make this company
-(Samah)
+We are college students who are majoring in computer science and are eager to apply our knowledge and skills to make a positive impact in the world. We draw inspiration from the numerous innovative products and solutions that have been developed to cater to the needs of individuals with disabilities. From prosthetics to exoskeletons, we are inspired by the many ways in which technology has been leveraged to improve accessibility and enhance the lives of those with disabilities. It is our hope that by designing and building a specialized car tailored to the needs of individuals with leg disabilities, we can further this progress and provide a reliable mode of transportation that promotes independence and freedom.
 
 ## Core Ethics
 1. Respect to all: This policy is a core item because in order for auto aid to be successful there needs to be a safe environment for all. We acknowledge there is a problem and will have no tolerance for discrimination based on race, gender, religion, ethnicity, or any other characteristic.

@@ -3,7 +3,6 @@ Write information about our team and how we are inspired to make this company
 (Samah)
 
 ## Core Ethics
-Item 3.
 1. Respect to all: This policy is a core item because in order for auto aid to be successful there needs to be a safe environment for all. We acknowledge there is a problem and will have no tolerance for discrimination based on race, gender, religion, ethnicity, or any other characteristic.
 
 2. Confidentiality: This policy is important to our employee's and customers' data. Since we plan on conducting human test driving it is important to keep their personal information private from the public due to any harassment or issues that may arise. We recognize the severity of personal information being disclosed about our employees and customers. So we aim to take high precautions ensuring that no personal information is disclosed.

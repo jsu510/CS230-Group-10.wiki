@@ -1,7 +1,7 @@
-## Our Team
-We are college students who are majoring in Computer Science and are eager to apply our knowledge and skills to make a positive impact in the world. We draw inspiration from the numerous innovative products and solutions that have been developed to cater to the needs of individuals with disabilities. From prosthetics to exoskeletons, we are inspired by the many ways in which technology has been leveraged to improve accessibility and enhance the lives of those with disabilities. It is our hope that by designing and building a specialized car tailored to the needs of individuals with leg disabilities, we can further this progress and provide a reliable mode of transportation that promotes independence and freedom.
 
 # Founders
+
+***
 
 ## **Chase Putnam**
 ![Screenshot_69](https://user-images.githubusercontent.com/124935357/228074991-442d99aa-6510-47cc-a886-f6a43e2ce92c.jpg)

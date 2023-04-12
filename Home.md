@@ -12,6 +12,9 @@ What we are trying to achieve is to mobilize people with leg disabilities. Regar
 ### Inspiration (Rework)
 Our idea was inspired by many other technological innovations that try to help people with disabilities. We empathize with this idea and pursue a goal of where we don’t let people’s disabilities hinder their life. We figured out that everyone should have one of the most important aspects of life, the freedom of mobility.
 
+## Our Team
+We are college students who are majoring in Computer Science and are eager to apply our knowledge and skills to make a positive impact in the world. We draw inspiration from the numerous innovative products and solutions that have been developed to cater to the needs of individuals with disabilities. From prosthetics to exoskeletons, we are inspired by the many ways in which technology has been leveraged to improve accessibility and enhance the lives of those with disabilities. It is our hope that by designing and building a specialized car tailored to the needs of individuals with leg disabilities, we can further this progress and provide a reliable mode of transportation that promotes independence and freedom.
+
 ### Technology
 Our technology focuses on assisting the driver's manual control of their vehicle. The driver will be able to use all functions of a car by interacting with our Artificial Intelligence technology. For example, they can accelerate, deaccelerate and brake through voice commands. In addition to that, our car includes many safety features within our detection system. 
 

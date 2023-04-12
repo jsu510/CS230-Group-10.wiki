@@ -1,8 +1,8 @@
 ![](https://github.com/jsu510/CS230-Group-10/blob/main/img/logo.png)
 ***
 
-
 # **AI for all your needs**
+
 ### What is Auto Aid?
 Auto Aid is a startup company that specializes in creating vehicles for individuals with leg disabilities. The company utilizes innovative technology and design principles to provide safe, reliable, and accessible transportation.
 

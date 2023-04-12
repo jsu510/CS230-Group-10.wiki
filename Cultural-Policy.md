@@ -12,7 +12,5 @@ Based on Auto Aid's mission, our desired company culture is centered around the 
 5. Growth and learning
 6. Compassion
 
-### Experiments
-Achieving vehicle safety is a key aspect of any car manufacturer, and it is important that we prioritize this in order to establish credibility and trust with our customers. Furthermore, achieving a higher safety percentage than Tesla's autopilot and having a lower fatality rate per mile driven will give us a competitive edge in the market. After achieving vehicle safety, the next priority experiment will be the test-drive experiments with customers who have no legs attempting to use voice control to accelerate, decelerate, and park the car. This experiment will help us determine if our technology is user-friendly and if modifications need to be made to improve the driving experience for our customers. Obtaining feedback from these test-drive experiments will help us identify any areas that need improvement before launching a newer version of the vehicle. Finally, the partnership experiment will be tested last as it is important to establish the safety and usability of our product before partnering with other companies. However, once our product is established as safe and user-friendly, partnering with other companies can help us expand our reach and provide additional benefits to our customers.
 
 

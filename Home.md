@@ -9,8 +9,7 @@ Auto Aid is a startup company that specializes in creating vehicles for individu
 ### Vision
 What we are trying to achieve is to mobilize people with leg disabilities. Regardless of their circumstances, we want to help them have access to go wherever they desire. We believe that transportation is an important quality of life and cars are able to fulfill that. By helping those who lost their legs to drive a car, their lifestyle will have many benefits from the freedom of mobility.
 
-
-### Inspiration
+### Inspiration (Rework)
 Our idea was inspired by many other technological innovations that try to help people with disabilities. We empathize with this idea and pursue a goal of where we don’t let people’s disabilities hinder their life. We figured out that everyone should have one of the most important aspects of life, the freedom of mobility.
 
 ### Technology

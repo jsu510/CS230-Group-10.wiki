@@ -4,7 +4,7 @@
 
 # **AI for all your needs**
 ### What is Auto Aid?
-Auto Aid is a startup company that specializes in creating vehicles for individuals with leg disabilities. The company utilizes innovative technology and design principles to provide safe, reliable, and accessible transportation for those who face mobility challenges due to leg disabilities.  The company's mission is to empower individuals with leg disabilities to achieve greater independence and mobility, enabling them to participate in everyday activities. 
+Auto Aid is a startup company that specializes in creating vehicles for individuals with leg disabilities. The company utilizes innovative technology and design principles to provide safe, reliable, and accessible transportation for those who face mobility challenges due to leg disabilities.  
 
 ### Vision
 What we are trying to achieve is to mobilize people with leg disabilities. Regardless of their circumstances, we want to help them have access to go wherever they desire. We believe that transportation is an important quality of life and cars are able to fulfill that. By helping those who lost their legs to drive a car, their lifestyle will have many benefits from the freedom of mobility.

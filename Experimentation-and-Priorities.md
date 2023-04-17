@@ -22,7 +22,7 @@
 * Receive a rate of one fatality every 100 million miles (more than Tesla’s rate of one fatality every 94 million miles).
 ***
 # Experimentation
-**Experimentation for OKR #1:**
+### **Experimentation for OKR #1:**
 1) Members evaluating the experiments will be the Auto Aid team
 2) Have customers with no legs attempt to use voice control to accelerate, decelerate, and park the car with a team member in a passenger seat for any assistance
 3) The experiment will be held outdoors with a series of challenges set for the customer to attempt driving, such as zig-zagging through cones, turning corners, and stopping at stop signs
@@ -38,7 +38,7 @@ In the survey for customer feedback, include a section in the end asking for the
 9) If 75% or more positive ratings aren’t reached, team will continue working on vehicle before launching a newer version
 10) If 75% or more positive ratings are reached, team will stick with their initial ideas on the car
 
-**Experimentation for OKR #2:**
+### **Experimentation for OKR #2:**
 1) Team will search for potential partners online
 2) They will create a ranking in the order from 1 to however many partnerships found (#1 should be the best partnership option)
 3) The proposal will then be typed out for the designated partner under their rankings
@@ -51,7 +51,7 @@ In the survey for customer feedback, include a section in the end asking for the
 6) After meeting with partners, team will look back at their drafted proposal and see if they are satisfied with the partnership
 7) If they agree, then the partnership proposal will be sent out to the companies and a partnership is finalized.  If not, a new partner should then be looked into
 
-**Experimentation for OKR #3:**
+### **Experimentation for OKR #3:**
 1) Team will search for crash-test safety workers online
 2) They will start conducting car crash tests from variable speeds and situations
 3) The results will be calculated based on how many dummy fatalities out of every 1000 crashes.

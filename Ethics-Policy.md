@@ -1,11 +1,12 @@
 # Core Ethics
-1. Respect to all: This policy is a core item because in order for auto aid to be successful there needs to be a safe environment for all. We acknowledge there is a problem and will have no tolerance for discrimination based on race, gender, religion, ethnicity, or any other characteristic.
+1. Respect for all: This policy is essential for the success of Auto Aid because a safe and inclusive environment is necessary for everyone. We acknowledge the existence of discrimination based on race, gender, religion, ethnicity, and other characteristics, and we have zero tolerance for it. 
 
-2. Confidentiality: This policy is important to our employee's and customers' data. Since we plan on conducting human test driving it is important to keep their personal information private from the public due to any harassment or issues that may arise. We recognize the severity of personal information being disclosed about our employees and customers. So we aim to take high precautions ensuring that no personal information is disclosed.
+2. Confidentiality: We recognize the importance of protecting the personal information of our employees and customers. As we plan to conduct human test driving, we will take every necessary precaution to keep their data private from the public to avoid any potential harassment or issues that may arise.
 
-3. Honesty: This policy item is immensely important because in order to make our vision a reality we must have honesty and stand against any false data or unethical business dealing. 
+3. Honesty: Honesty is a fundamental aspect of our company, and it is critical to making our vision a reality. We are committed to standing against any false data or unethical business dealings to ensure the trust of our customers. 
 
-4. Social Responsibility: Our commitment is to provide safe testing and correct data through AI, ensuring that we uphold cultural, social, and legal norms in the areas operate. We will be responsible for the way we act toward society and the environment.
+4. Social Responsibility: We are committed to providing safe testing and correct data through AI, while also upholding cultural, social, and legal norms in the areas we operate. We take responsibility for our actions towards society and the environment, and we aim to be socially responsible.
+
 
 # Board Members
 

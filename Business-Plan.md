@@ -27,8 +27,6 @@ As Auto Aid, we hoped to spread more awareness about our solutions to those in n
 We are college students who are majoring in Computer Science and are eager to apply our knowledge and skills to make a positive impact in the world. We draw inspiration from the numerous innovative products and solutions that have been developed to cater to the needs of individuals with disabilities. From prosthetics to exoskeletons, we are inspired by the many ways in which technology has been leveraged to improve accessibility and enhance the lives of those with disabilities. It is our hope that by designing and building a specialized car tailored to the needs of individuals with leg disabilities, we can further this progress and provide a reliable mode of transportation that promotes independence and freedom.
 
 ### **Chase Putnam**
-![Screenshot_69](https://user-images.githubusercontent.com/124935357/228074991-442d99aa-6510-47cc-a886-f6a43e2ce92c.jpg)
-
 Chase is a student majoring in Computer Science at California State University, East Bay. He has skills in python coding, graphic design, and building websites. Chase also serves as one of the founders of Auto Aid, in which he and his team hope to provide assistance for those disabled and who need to drive through artificial intelligence technology. The goal is to improve the life of disabled humans who want to be able to drive but have disabled legs. In his vision, everyone should have equal opportunity to live the same life as everyone else. As he works on assisted driving with artificial intelligence, he will be able to make his vision a reality through Auto Aid. 
 
 

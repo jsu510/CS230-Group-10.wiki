@@ -1,26 +1,3 @@
-# Strategy
- ### OKR #1:
-
-
-**Objective:** Receive customer satisfaction <br /> **Key Results:** 
-* Conduct up to 50 test-drive experiments with customers
-* Receive over 40% customer feedback about different AI or physical vehicle improvements
-* Achieve up to 75% or more positive ratings
-***
-
-### OKR #2:
-**Objective:** Build a partnership to increase sales <br /> **Key Results:** 
-* Draft partnership proposals 
-* Meet with at least 2 or 3 other partners
-* Finalize partnership with 2 or more partners
-***
-
-### OKR #3:
-**Objective:** Achieve vehicle safety <br /> **Key Results:**
-* Conduct up to 1000 safety test-crash experiments with dummies and analyze them.
-* Receive a higher safety percentage than Tesla’s autopilot at 38 percent safer than driving regularly.
-* Receive a rate of one fatality every 100 million miles (more than Tesla’s rate of one fatality every 94 million miles).
-***
 # Experimentation
 ### **Experimentation for OKR #1:**
 1) Members evaluating the experiments will be the Auto Aid team

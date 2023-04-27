@@ -1,4 +1,4 @@
- A. Company Name 
+###  A. Company Name 
 ![](https://github.com/jsu510/CS230-Group-10/blob/main/img/logo.png)
 ***
 

@@ -47,21 +47,21 @@ One close competitor for the next few years is the self-driving Tesla car. It ha
 
 ## Strategy
 
-OKR #1: 
+### OKR #1: 
 Objective: Receive customer satisfaction
 Key Results: 
 Conduct up to 50 test-drive experiments with customers
 Receive over 40% customer feedback about different AI or physical vehicle improvements
 Achieve up to 75% or more positive ratings
 
-OKR #2: 
+### OKR #2: 
 Objective: Build a partnership to increase sales
 Key Results: 
 Draft partnership proposals 
 Meet with at least 2 or 3 other partners
 Finalize partnership with 2 or more partners
 
-OKR #3:
+### OKR #3:
 Objective: Achieve vehicle safety 
 Key Results: 
 Conduct up to 1000 safety test-crash experiments with dummies and analyze them.

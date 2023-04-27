@@ -50,23 +50,23 @@ One close competitor for the next few years is the self-driving Tesla car. It ha
 ### OKR #1: 
 Objective: Receive customer satisfaction
 Key Results: 
-Conduct up to 50 test-drive experiments with customers
-Receive over 40% customer feedback about different AI or physical vehicle improvements
-Achieve up to 75% or more positive ratings
+1) Conduct up to 50 test-drive experiments with customers
+2) Receive over 40% customer feedback about different AI or physical vehicle improvements
+3) Achieve up to 75% or more positive ratings
 
 ### OKR #2: 
 Objective: Build a partnership to increase sales
 Key Results: 
-Draft partnership proposals 
-Meet with at least 2 or 3 other partners
-Finalize partnership with 2 or more partners
+1) Draft partnership proposals 
+2) Meet with at least 2 or 3 other partners
+3) Finalize partnership with 2 or more partners
 
 ### OKR #3:
 Objective: Achieve vehicle safety 
 Key Results: 
-Conduct up to 1000 safety test-crash experiments with dummies and analyze them.
-Receive a higher safety percentage than Tesla’s autopilot at 38 percent safer than driving regularly.
-Receive a rate of one fatality every 100 million miles (more than Tesla’s rate of one fatality every 94 million miles).
+1) Conduct up to 1000 safety test-crash experiments with dummies and analyze them.
+2) Receive a higher safety percentage than Tesla’s autopilot at 38 percent safer than driving regularly.
+3) Receive a rate of one fatality every 100 million miles (more than Tesla’s rate of one fatality every 94 million miles).
 
 One close competitor for the next few years is the self-driving Tesla car. It has the ability to self-drive with a click of a button and is currently only able to change lanes and exit freeways, but will soon be able to drive completely in auto-drive. We think the best way to maximize the startup's potential for the future is to add a unique addition that a Tesla won’t have, which could be the voice AI feature of our cars. The AI voice feature could not only be a way to prove innovation, but also show others that our product is different from any other car. With Tesla being a key competitor, it is shown to be the driving force of our product as we aspire to create something different, unlike any other car.	
 

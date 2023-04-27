@@ -66,4 +66,8 @@ Key Results:
 
 One close competitor for the next few years is the self-driving Tesla car. It has the ability to self-drive with a click of a button and is currently only able to change lanes and exit freeways, but will soon be able to drive completely in auto-drive. We think the best way to maximize the startup's potential for the future is to add a unique addition that a Tesla won’t have, which could be the voice AI feature of our cars. The AI voice feature could not only be a way to prove innovation, but also show others that our product is different from any other car. With Tesla being a key competitor, it is shown to be the driving force of our product as we aspire to create something different, unlike any other car.	
 
+# Slogan
+**"AI for all your needs"**
+
+
 

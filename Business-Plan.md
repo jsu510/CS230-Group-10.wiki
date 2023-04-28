@@ -59,7 +59,7 @@ Key Results:
 Objective: Achieve vehicle safety 
 Key Results: 
 1) Conduct up and analyze to 1000 safety test-crash experiments with dummies.
-2) Receive a higher safety percentage than Tesla’s autopilot at 38 percent safer than driving regularly.
+2) Receive a higher safety percentage than Tesla’s autopilot and regular driving.
 3) Receive a rate of one fatality every 100 million miles (more than Tesla’s rate of one fatality every 94 million miles).
 
 ### Competitor

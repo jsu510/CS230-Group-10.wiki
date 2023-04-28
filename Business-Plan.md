@@ -17,7 +17,7 @@ Our purpose is to create a world where everyone has the same opportunity for tra
 ### Innovation
 https://www.goldentech.com/
 
-We've partnered with Golden Technology because their products of motorized wheelchairs perfectly complement our vehicles. We came to a concept where we integrate their motorized wheelchair within our vehicle as a driver seat. In this way, drivers will have better accessibility and convenience to enter and exit vehicles without the need to rely on others.
+We've partnered with Golden Technology because their products of motorized wheelchairs perfectly complement our vehicles. We came to a concept where we integrated their motorized wheelchair within our vehicle as a driver seat. In this way, drivers will have better accessibility and convenience to enter and exit vehicles without the need to rely on others.
 
 ### Technology
 https://www.ibm.com/us-en/

@@ -23,7 +23,7 @@ Our Artificial Intelligence technology has been supported by one of our partnere
 ### Awareness
 https://www.pwdf.org/
 
-As Auto Aid, we hoped to spread more awareness about our solutions to those in need. With our partnership with People with Disabilities Foundation, we hope to achieve that. Our goals are aligned with each other as we both want to provide the support to those in need. We want to offer an solution to people who want to drive but couldn't because of their physical disabilities. Through this partnership, Auto Aim aims to expand its outreach and promote our revolutionary technology. Together, we are committed to ensure our mission resonates for those in need.
+As Auto Aid, we hope to spread more awareness about our solutions to those in need. With our partnership with People with Disabilities Foundation, we hope to achieve that. Our goals are aligned with each other as we both want to provide the support to those in need. We want to offer an solution to people who want to drive but couldn't because of their physical disabilities. Through this partnership, Auto Aim aims to expand its outreach and promote our revolutionary technology. Together, we are committed to ensure our mission resonates for those in need.
 
 # Our Team
 ### **Chase Putnam**
@@ -63,9 +63,9 @@ Key Results:
 3) Receive a rate of one fatality every 100 million miles (more than Tesla’s rate of one fatality every 94 million miles).
 
 ### Competitor
-Tesla is one of our close competitors given their Autopilot system. Their system are equipped with various features: Auto Lane Change, Autopark, Autosteer etc. It is clear that their aim was to create a fully autonomous driving experience. However, we have learned from their approach that it can lead to overreliance on technology, which can be extremely dangerous. Tesla's Autopilot system has faced challenges in complex analysis of roads which raises safety concerns.
+Tesla is one of our close competitors given their Autopilot system. Their system are equipped with various features: Auto Lane Change, Autopark, Autosteer etc. It is clear that their aim was to create a fully autonomous driving experience. However, we have learned from their approach that it can lead to overreliance on technology, which can be extremely dangerous. We discovered that their autopilot system has faced challenges in analyzing complex road scenarios which led to accidents.
 
-In contrast, Auto Aid takes a different approach by offering manual control of our vehicles through voice commands. We believe this approach improves safety and reliability by empowering drivers to make real-time judgments and respond to dynamic road conditions. By reducing the risk of machine errors and anomalies, drivers can have greater confidence in their control over the vehicle's movements. Moreover, our approach enhances the overall driving experience, particularly appealing to driving enthusiasts who value a personal connection with their vehicles.
+In contrast, we took a different approach by offering manual control of our vehicles through voice commands. We believe in this way, it improves the safety and reliability of our vehicles. Our drivers can make real-time judgments and respond to dynamic road conditions which reduces the risk of machine errors and other anomalies. Not only that, but it can enhance the overall driving experience, appealing to drivers who enjoy operating the vehicle.
 
 What we learned from Tesla's case study is the importance of balance between technology and driver control. We can continue to use Artificial Intelligence to assist the driving experience rather than replacing it entirely. This ensures the driver's overall independence and accountability on the road. Our commitment to driver engagement differentiates us in the auto industry. This unique position presents significant potential for future growth. To capitalize on this, we will continue to evolve our products, optimize our solutions and expand accessibility to a diverse range of various physical disabilities.
 

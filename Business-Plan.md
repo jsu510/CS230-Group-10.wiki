@@ -5,10 +5,10 @@
 #  Long-Term Vision Statement 
 What we are trying to achieve is to mobilize people with leg disabilities. Regardless of their circumstances, we want to help them have access to go wherever they desire. We believe that transportation is an important quality of life and cars are able to fulfill that. By helping those who lost their legs to drive a car, their lifestyle will gain many benefits from the freedom of mobility. We were inspired by many other technological innovations aims to help people with disabilities. We hope to follow this path by asking ourselves these important questions:
 
-1) How can we maximize our impact?
-2) What engages our passion?
+1) How can we ensure maximum accessibility?
+2) How can we innovate?
 
-By consistently revisiting these essential questions, we ensure that our choices, strategies, and actions align with our purpose, values, and mission, guiding us toward creating a lasting and positive impact in the lives of individuals with leg disabilities.
+By incorporating these key questions into our decision-making process, we ensure that our choices align with our purpose, values, and mission. They serve as touchstones that guide our efforts towards creating impactful solutions, engaging our passions, and making a difference in the lives of individuals with leg disabilities.
 
 # **External Opportunities**
 

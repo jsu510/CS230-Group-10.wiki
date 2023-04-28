@@ -17,7 +17,7 @@ Our purpose is to create a world where everyone has the same opportunity for tra
 ### Built-in Wheelchair
 https://www.goldentech.com/
 
-We have partnered with Golden Technology as our products are aligned with each other. Their motorized wheelchairs perfectly complement our vehicles. We've been exploring variety of innovative ways on how to integrate motorized wheelchairs within our vehicles. We came to a design where we used an motorized wheelchair to serve as a driver seat. In this concept, drivers will have better accessibility and convenience to enter and exit vehicles independently without relying on others.
+We've partnered with Golden Technology because their products of motorized wheelchairs perfectly complement our vehicles. We came to a concept where we integrate their motorized wheelchair within our vehicle as a driver seat. In this way, drivers will have better accessibility and convenience to enter and exit vehicles without the need to rely on others.
 
 ### Artificial Intelligence
 https://www.ibm.com/us-en/
@@ -27,7 +27,7 @@ Our Artificial Intelligence technology has been supported by one of our partnere
 ### Awareness
 https://www.pwdf.org/
 
-As Auto Aid, we hope to spread more awareness about our solutions to those in need. With our partnership with People with Disabilities Foundation, we hope to achieve that. Our goals are aligned with each other as we both want to provide the support to those in need. We want to offer an solution to people who want to drive but couldn't because of their physical disabilities. Through this partnership, Auto Aim aims to expand its outreach and promote our revolutionary technology. Together, we are committed to ensure our mission resonates for those in need.
+As Auto Aid, we hope to spread more awareness about our solutions. That is why we decided to partnered with People with Disabilities Foundation, as they can help advocate our revolutionary technology. Through this partnership, it could help expand our outreach and ensure our mission resonates for those in need.
 
 # Our Team
 ### **Chase Putnam**

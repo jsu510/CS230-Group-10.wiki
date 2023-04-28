@@ -2,12 +2,13 @@
 ![](https://github.com/jsu510/CS230-Group-10/blob/main/img/logo.png)
 ***
 
-# **"AI for all your needs"**
-
 #  Long-Term Vision Statement 
-Auto Aid is a startup company that specializes in creating vehicles for individuals with leg disabilities. The company utilizes innovative technology and design principles to provide safe, reliable, and accessible transportation.
+What we are trying to achieve is to mobilize people with leg disabilities. Regardless of their circumstances, we want to help them have access to go wherever they desire. We believe that transportation is an important quality of life and cars are able to fulfill that. By helping those who lost their legs to drive a car, their lifestyle will gain many benefits from the freedom of mobility. We were inspired by many other technological innovations aims to help people with disabilities. We hope to follow this path by asking ourselves these important questions:
 
-What we are trying to achieve is to mobilize people with leg disabilities. Regardless of their circumstances, we want to help them have access to go wherever they desire. We believe that transportation is an important quality of life and cars are able to fulfill that. By helping those who lost their legs to drive a car, their lifestyle will gain many benefits from the freedom of mobility. We were inspired by many other technological innovations aims to help people with disabilities. We hope to follow this path by asking ourselves these important questions How can we give them the opportunity to drive? How far can we reach to help a variety of leg disabilities?
+> How can we maximize our impact?
+> What engages our passion?
+
+By consistently revisiting these essential questions, we ensure that our choices, strategies, and actions align with our purpose, values, and mission, guiding us toward creating a lasting and positive impact in the lives of individuals with leg disabilities.
 
 Our technology focuses on assisting the driver's manual control of their vehicle. The driver will be able to use all functions of a car by interacting with our Artificial Intelligence technology. For example, they can accelerate, deaccelerate and brake through voice commands. In addition to that, our car includes many safety features within our detection system. 
 

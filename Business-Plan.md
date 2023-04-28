@@ -19,7 +19,7 @@ https://www.goldentech.com/
 
 We've partnered with Golden Technology because their products of motorized wheelchairs perfectly complement our vehicles. We came to a concept where we integrate their motorized wheelchair within our vehicle as a driver seat. In this way, drivers will have better accessibility and convenience to enter and exit vehicles without the need to rely on others.
 
-### Artificial Intelligence
+### Technology
 https://www.ibm.com/us-en/
 
 Our Artificial Intelligence technology has been supported by one of our partnered companies, The International Business Machines Corporation. Due to their work as one of the leading companies in technology, we've decided to partner with them to work as the back-end of our company. With this partnership, our products will continue to evolve and remain competitive with the industry.

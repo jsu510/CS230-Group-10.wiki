@@ -3,7 +3,11 @@
 ***
 
 #  Long-Term Vision Statement 
-Our goals at Auto Aid is to build advanced vehicles that utilizes Artificial Intelligence to help people with leg disabilities drive. We were inspired by many technological innovations that aims to make an positive impact onto the world. One of our main inspirations came from our professor's Mobile Visual Assistant, iSight. which is an application that is designed to detect objects for the visually impaired. This experience ignited our passion to utilize technology to help those in need. Our purpose is to create a world where everyone has the same opportunity for transportation. We want people to be empowered from our vehicles and gain independence. It is our mission to revolutionize the transportation industry by producing advanced technological accessible vehicles tailored to the needs of individuals with leg disabilities. We aim to remove thee physical limitations and provide a accessible, safe and reliable transportation that will significantly improve their overall quality of life. Our belief in the values of innovation and accessibility drives us towards accomplishing our mission.
+Our goals at Auto Aid is to build advanced vehicles that utilizes Artificial Intelligence to help people with leg disabilities drive.
+ 
+We were inspired by many technological innovations that aims to make an positive impact onto the world. One of our main inspirations came from our professor's Mobile Visual Assistant, iSight. which is an application that is designed to detect objects for the visually impaired. This experience ignited our passion to utilize technology to help those in need. 
+
+Our purpose is to create a world where everyone has the same opportunity for transportation. We want people to be empowered from our vehicles and gain independence. It is our mission to revolutionize the transportation industry by producing advanced technological accessible vehicles tailored to the needs of individuals with leg disabilities. We aim to remove the physical limitations and provide a accessible, safe and reliable transportation that will significantly improve their overall quality of life. Our belief in the values of innovation and accessibility drives us to accomplish our mission.
 
 1) How can we ensure accessibility?
 2) How can we continue to innovate ourselves?

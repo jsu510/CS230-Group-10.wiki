@@ -15,17 +15,17 @@ Our purpose is to create a world where everyone has the same opportunity for tra
 # **External Opportunities**
 
 ### Innovation
-https://www.goldentech.com/
+[Golden Technology](https://www.goldentech.com/)
 
 We've partnered with Golden Technology because their products of motorized wheelchairs perfectly complement our vehicles. We came to a concept where we integrated their motorized wheelchair within our vehicle as a driver seat. In this way, drivers will have better accessibility and convenience to enter and exit vehicles without the need to rely on others.
 
 ### Technology
-https://www.ibm.com/us-en/
+[International Business Machines](https://www.ibm.com/us-en/)
 
 Our Artificial Intelligence technology has been supported by one of our partnered companies, The International Business Machines Corporation. Due to their work as one of the leading companies in technology, we've decided to partner with them to work as the back-end of our company. With this partnership, our products will continue to evolve and remain competitive with the industry.
 
 ### Awareness
-https://www.pwdf.org/
+[People with Disabilities Foundation](https://www.pwdf.org/)
 
 As Auto Aid, we hope to spread more awareness about our solutions. That is why we decided to partnered with People with Disabilities Foundation, as they can help advocate our revolutionary technology. Through this partnership, it could help expand our outreach and ensure our mission resonates for those in need.
 

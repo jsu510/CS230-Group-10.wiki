@@ -8,8 +8,6 @@ What we are trying to achieve is to mobilize people with leg disabilities. Regar
 1) How can we ensure maximum accessibility?
 2) How can we innovate?
 
-By incorporating these key questions into our decision-making process, we ensure that our choices align with our purpose, values, and mission. They serve as touchstones that guide our efforts towards creating impactful solutions, engaging our passions, and making a difference in the lives of individuals with leg disabilities.
-
 # **External Opportunities**
 
 ### Built-in Wheelchair

@@ -3,9 +3,9 @@
 ***
 
 #  Long-Term Vision Statement 
-What we are trying to achieve is to mobilize people with leg disabilities. Regardless of their circumstances, we want to help them have access to go wherever they desire. We believe that transportation is an important quality of life and cars are able to fulfill that. By helping those who lost their legs to drive a car, their lifestyle will gain many benefits from the freedom of mobility. We were inspired by many other technological innovations aims to help people with disabilities. We hope to follow this path by asking ourselves these important questions:
+Our goals at Auto Aid is to manufacture advanced vehicles equipped with Artificial Intelligence that enables individuals with leg disabilities to drive seamlessly through voice commands. We were inspired by many technological innovations that aims to make an positive impact onto the world. One of our main inspirations came from our professor's Mobile Visual Assistant, iSight, which is designed to detect objects for the visually impaired. This experience ignited our passion to utilize technology to help those in need. Our purpose is to create a world where everyone has the same opportunity for transportation. We want people to be empowered from our vehicles and gain independence. It is our mission to revolutionize the transportation industry by producing advanced technological accessible vehicles tailored to the needs of individuals with leg disabilities. We aim to remove thee physical limitations and provide a accessible, safe and reliable transportation that will significantly improve their overall quality of life. Our belief in the values of innovation and accessibility drives us towards accomplishing our mission.
 
-1) How can we ensure maximum accessibility?
+1) How can we ensure accessibility?
 2) How can we innovate?
 
 # **External Opportunities**

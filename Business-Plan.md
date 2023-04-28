@@ -10,10 +10,6 @@ What we are trying to achieve is to mobilize people with leg disabilities. Regar
 
 By consistently revisiting these essential questions, we ensure that our choices, strategies, and actions align with our purpose, values, and mission, guiding us toward creating a lasting and positive impact in the lives of individuals with leg disabilities.
 
-Our technology focuses on assisting the driver's manual control of their vehicle. The driver will be able to use all functions of a car by interacting with our Artificial Intelligence technology. For example, they can accelerate, deaccelerate and brake through voice commands. In addition to that, our car includes many safety features within our detection system. 
-
-We believe this approach in technology is the best to assist drivers simply because we want them to drive again like normal people. Technology can only go so far to detect all variables of the real world. With our cars, they will be able to drive without the overreliance on technology. Any machine errors and risk of anomalies are significantly reduced. They will able to drive cars safely knowing the wheels are in their hands.
-
 # **External Opportunities**
 
 ### Built-in Wheelchair

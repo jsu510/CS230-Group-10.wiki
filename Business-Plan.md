@@ -3,7 +3,7 @@
 ***
 
 #  Long-Term Vision Statement 
-Our goals at Auto Aid is to build advanced vehicles that utilizes Artificial Intelligence to help people with leg disabilities drive.
+Our goals at Auto Aid is to build advanced vehicles that utilizes Artificial Intelligence to help people with leg disabilities drive. Through the integration of our technology, our drivers can control various functions through voice commands such as changing their speed, braking, shifting gears etc. This innovation removes the reliance for a traditional pedal and improves accessibility by overcoming physical barriers.
  
 We were inspired by many technological innovations that aims to make an positive impact onto the world. One of our main inspirations came from our professor's Mobile Visual Assistant, iSight, which is an application that is designed to detect objects for the visually impaired. This experience ignited our passion to utilize technology to help those in need. 
 
